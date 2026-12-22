@@ -16,7 +16,7 @@ The CV is intentionally independent of the app build. Place the final PDF in the
 
 ## Stack and prerequisites
 
-- Node.js 20 (see `.nvmrc`) and npm
+- Node.js 24 (see `.nvmrc` and the package engine requirement) and npm
 - React 19
 - Vite 6
 - An AWS S3 bucket for hosting; GitHub Actions and an AWS IAM OIDC role for automated deployment
@@ -128,7 +128,7 @@ Sensitive metadata keys (such as tokens, credentials, cookies, passwords, and AP
 | S3 upload is denied | Confirm `AWS_REGION`, `S3_BUCKET`, and the role's `s3:ListBucket` and `s3:PutObject` permissions. |
 | Site is stale after deployment | Check the `index.html` no-cache response headers and invalidate the CloudFront distribution if one is used. |
 | CV link returns 404 | Upload the PDF to the bucket root with the exact key `cv.pdf` and verify the origin's read policy. |
-| Local build fails | Confirm Node.js 20, run `npm ci`, then inspect the first Vite diagnostic. |
+| Local build fails | Confirm Node.js 24, run `npm ci`, then inspect the first Vite diagnostic. |
 
 Never put AWS credentials, tokens, or private CV details in application logs or GitHub Actions variables. The workflow's role ARN, region, and bucket name are configuration, not credentials.
 
@@ -152,5 +152,5 @@ src/data/portfolio.js      CV-derived site content
 src/lib/logger.js          Structured and redacted browser logger
 src/main.jsx               Browser startup and lifecycle diagnostics
 src/styles.css             Responsive portfolio styles
-tests/logger.test.js        Logger contract and redaction tests
+tests/                      Logger and portfolio data tests
 ```

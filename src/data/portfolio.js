@@ -164,7 +164,7 @@ export const portfolio = {
     },
     {
       label: "YouTube",
-      href: "https://www.youtube.com/@ranul",
+      href: "https://www.youtube.com/@RanulD",
     },
   ],
 };

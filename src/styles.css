@@ -179,6 +179,7 @@ a:hover .arrow-icon {
   gap: 9px;
   margin: 0 0 26px;
   color: #686b60;
+  font-size: 11px;
 }
 
 .status-dot {
@@ -263,7 +264,7 @@ p {
 .cv-note {
   margin: 14px 0 0;
   color: #8a8b82;
-  font-size: 11px;
+  font-size: 12px;
 }
 
 .cv-note a {
@@ -403,7 +404,7 @@ p {
 .section-label {
   margin: 6px 0 0;
   color: #77796f;
-  font-size: 9px;
+  font-size: 11px;
   white-space: nowrap;
 }
 
@@ -456,13 +457,13 @@ p {
 
 .intro-aside p {
   margin-bottom: 4px;
-  font-size: 11px;
+  font-size: 12px;
   font-weight: 600;
 }
 
 .intro-aside span:last-child {
   color: #898b81;
-  font-size: 10px;
+  font-size: 12px;
   line-height: 1.6;
 }
 
@@ -481,7 +482,7 @@ p {
 .section-note {
   margin: 0;
   color: #85877d;
-  font-size: 11px;
+  font-size: 13px;
 }
 
 .experience-list {
@@ -526,20 +527,21 @@ p {
 .experience-company {
   margin-bottom: 0;
   color: #77796f;
-  font-size: 12px;
+  font-size: 13px;
 }
 
 .experience-date {
   margin: 4px 0 0;
   color: #77796f;
-  font-size: 9px;
+  font-size: 13px;
+  letter-spacing: 0.02em;
   white-space: nowrap;
 }
 
 .experience-summary {
   margin-bottom: 11px;
   color: #53564d;
-  font-size: 13px;
+  font-size: 14px;
   line-height: 1.75;
 }
 
@@ -547,7 +549,7 @@ p {
   margin: 0;
   padding-left: 17px;
   color: #77796f;
-  font-size: 12px;
+  font-size: 14px;
   line-height: 1.85;
 }
 
@@ -599,7 +601,7 @@ p {
 
 .project-type {
   color: #77796f;
-  font-size: 9px;
+  font-size: 12px;
 }
 
 .project-card h3 {
@@ -613,7 +615,7 @@ p {
   max-width: 480px;
   margin-bottom: 22px;
   color: #686b60;
-  font-size: 12px;
+  font-size: 14px;
   line-height: 1.75;
 }
 
@@ -632,7 +634,7 @@ p {
   border-radius: 2px;
   color: #57594f;
   font-family: var(--mono);
-  font-size: 8px;
+  font-size: 10px;
 }
 
 .skills-section {
@@ -666,7 +668,7 @@ p {
 
 .skill-group h3 {
   margin-bottom: 11px;
-  font-size: 12px;
+  font-size: 13px;
 }
 
 .skill-group ul {
@@ -680,7 +682,7 @@ p {
 
 .skill-group li {
   color: #77796f;
-  font-size: 11px;
+  font-size: 13px;
   line-height: 1.6;
 }
 
@@ -726,7 +728,7 @@ p {
 .education-item p {
   margin-bottom: 0;
   color: #77796f;
-  font-size: 12px;
+  font-size: 13px;
 }
 
 .contact-section {
@@ -756,7 +758,7 @@ p {
   margin-bottom: 12px;
   color: var(--accent);
   font-family: var(--mono);
-  font-size: 9px;
+  font-size: 11px;
   letter-spacing: 0.08em;
   text-transform: uppercase;
 }
@@ -770,7 +772,7 @@ p {
   max-width: 430px;
   margin-bottom: 22px;
   color: #686b60;
-  font-size: 13px;
+  font-size: 14px;
   line-height: 1.75;
 }
 
@@ -786,7 +788,7 @@ p {
   align-items: center;
   gap: 6px;
   color: #65675e;
-  font-size: 11px;
+  font-size: 12px;
   text-decoration-color: #b7b7ac;
   text-underline-offset: 4px;
 }
@@ -823,7 +825,7 @@ p {
 }
 
 .footer-wordmark {
-  font-size: 11px;
+  font-size: 12px;
 }
 
 .footer-wordmark .wordmark-mark {
@@ -835,7 +837,7 @@ p {
 .site-footer p {
   margin: 0;
   color: #85877d;
-  font-size: 10px;
+  font-size: 12px;
 }
 
 .site-footer > a:last-child {
